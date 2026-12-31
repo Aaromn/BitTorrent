@@ -1,0 +1,6 @@
+/build/
+/tests/
+*.o
+random_256m.torrent
+random_256m.torrent:Zone.Identifier
+random_256m.torrent.http
